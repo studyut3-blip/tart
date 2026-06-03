@@ -1,0 +1,12 @@
+body {
+  font-family: "Noto Sans JP", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  font-size:20px;
+  background-image:url(images/siami-tan-cMhAZqjfE2w-unsplash.jpg);
+  background-size:cover;
+}
+.container-tart{
+    max-width:960px;
+}
